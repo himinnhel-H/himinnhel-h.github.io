@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111411">
+  <meta name="description" content="HiminnHel — enlaces y presencia digital.">
+  <title>HiminnHel — Links</title>
+  <style>
+    :root {
+      --bg: #101310;
+      --panel: rgba(25, 30, 26, .82);
+      --text: #e9e8df;
+      --muted: #a5aa9f;
+      --line: rgba(220, 225, 210, .15);
+      --accent: #b6bca9;
+      --hover: #252d26;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(117, 133, 111, .15), transparent 48%),
+        linear-gradient(145deg, #0c100d, #171c17 55%, #101310);
+      font-family: Georgia, "Times New Roman", serif;
+      display: grid; place-items: center; padding: 34px 18px;
+    }
+    .wrap { width: min(100%, 520px); text-align: center; }
+    .ornament { color: #899381; letter-spacing: .5em; font-size: 13px; margin-bottom: 22px; }
+    .runes {
+      color: #aeb6a4; font-size: clamp(19px, 5vw, 25px);
+      letter-spacing: .22em; margin: 0 0 16px; font-family: "Times New Roman", serif;
+    }
+    h1 {
+      margin: 0; font-size: clamp(42px, 10vw, 62px);
+      font-weight: 400; letter-spacing: .075em;
+    }
+    .subtitle {
+      color: var(--muted); font: 11px/1.8 Arial, sans-serif;
+      letter-spacing: .28em; text-transform: uppercase; margin: 13px 0 30px;
+    }
+    .rule { width: 64px; height: 1px; background: var(--line); margin: 0 auto 28px; }
+    .intro { color: #c4c8bd; font-size: 15px; line-height: 1.7; margin: 0 auto 28px; max-width: 360px; }
+    .links { display: grid; gap: 11px; }
+    .link {
+      display: block; padding: 16px 20px; border: 1px solid var(--line);
+      border-radius: 4px; color: var(--text); text-decoration: none;
+      background: var(--panel); font: 12px Arial, sans-serif;
+      letter-spacing: .2em; text-transform: uppercase;
+      transition: background .2s, border-color .2s, transform .2s;
+    }
+    .link:hover { background: var(--hover); border-color: rgba(220,225,210,.35); transform: translateY(-2px); }
+    footer { color: #777f73; font: 10px Arial, sans-serif; letter-spacing: .2em; margin-top: 38px; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="ornament" aria-hidden="true">✧ ───────── ✧</div>
+    <p class="runes" aria-label="HiminnHel, transliterado aproximadamente al futhark antiguo">ᚺᛁᛗᛁᚾᚾᚺᛖᛚ</p>
+    <h1>HiminnHel</h1>
+    <p class="subtitle">A quiet place among the worlds</p>
+    <div class="rule"></div>
+    <p class="intro">Mis espacios, proyectos y presencia en línea.</p>
+
+    <nav class="links" aria-label="Redes sociales">
+      <!-- Cambia cada URL por el enlace real de tu perfil. El nombre de usuario puede ser himinnhel. -->
+      <a class="link" href="https://www.instagram.com/himinnhel/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a class="link" href="https://www.tiktok.com/@himinnhel" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a class="link" href="https://www.youtube.com/@himinnhel" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a class="link" href="https://www.twitch.tv/himinnhel" target="_blank" rel="noopener noreferrer">Twitch</a>
+      <a class="link" href="https://x.com/himinnhel" target="_blank" rel="noopener noreferrer">X</a>
+    </nav>
+
+    <footer>HIMINNHEL · EST. IN YOUR OWN WAY</footer>
+  </main>
+</body>
+</html>
